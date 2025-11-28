@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hi, I'm BoleaX
 
-<!--
-**BoleaX/BoleaX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 💻 Passionate about building clean, efficient, and maintainable software  
+- 🌱 Constantly improving my skills and exploring modern technologies  
+- 🎯 Focused on writing clear architecture and solving real problems through code  
+- 🔧 Enjoy experimenting with new tools, optimizing workflows, and automating routine tasks  
+- 🧠 Interested in backend engineering, system design, and scalable applications  
+- 🤝 Open to collaboration, code reviews, and meaningful open-source contributions  
+- 🚀 Motivated by creating products that are simple, useful, and pleasant to use  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+**Languages:**  
+`JavaScript` · `TypeScript` · `Python` · `C++`
+
+**Frameworks & Tools:**  
+`React` · `Node.js` · `Express` · `Docker` · `Git`
+
+**Databases:**  
+`PostgreSQL` · `MongoDB`
+
+---
